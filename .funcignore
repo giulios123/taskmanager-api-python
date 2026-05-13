@@ -1,0 +1,13 @@
+.git*
+.vscode
+local.settings.json
+test
+tests
+.venv
+venv
+__pycache__
+.pytest_cache
+.coverage
+coverage.xml
+htmlcov
+pyproject.toml
